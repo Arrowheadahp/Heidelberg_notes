@@ -100,7 +100,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Semester 2/SWE Seminar/USEAgent as AI Software Engineer.md",
                 "collapseAll": false,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -185,7 +184,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 445.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -204,27 +203,21 @@
   },
   "active": "2cb299b617f1a224",
   "lastOpenFiles": [
-    "Semester 2/Agentic Seminar/A-MEM.md",
-    "Semester 2/Agentic Seminar/Agentic Problem Solving.md",
     "Semester 2/Agentic Seminar/Presentation outline AMem.md",
     "Semester 2/Agentic Seminar/A-Mem presentation outline 2.md",
-    "conflict-files-obsidian-git.md",
+    "Semester 2/SWE Seminar/USEAgent.md",
     "Semester 2/SWE Seminar/USEAgent as AI Software Engineer.md",
+    "Semester 2/SWE Seminar/Research Topics in SWE.md",
+    "Semester 2/SWE Seminar/USE-Bench.md",
+    "Semester 2/SWE Seminar",
     "Images/Pasted image 20261115010826.png",
     "Images/Pasted image 20261115010028.png",
     "Images/Pasted image 20261114190236.png",
-    "Semester 2/SWE Seminar/USEAgent.md",
     "Images/Pasted image 20261114185803.png",
     "Images/Pasted image 20261114161026.png",
     "Images/Pasted image 20261114005327.png",
-    "Semester 2/Agentic Seminar/ReAct.md",
-    "Semester 2/SWE Seminar/USE-Bench.md",
     "Images/Pasted image 20261112082332.png",
-    "Semester 2/Embedded ML/Embedded Machine Learning.md",
-    "Semester 2/Embedded ML/Batch Gradient Descent.md",
-    "Semester 2/SWE Seminar",
-    "Semester 2/SWE Seminar/Research Topics in SWE.md",
-    "Courses.md",
+    "Semester 2/Agentic Seminar/A-MEM.md",
     "Semester 1/Computer Vision/Geometry of 2 views.md",
     "Semester 1/Reinforcement Learning/N-Step Bootstrapping.md",
     "Semester 1/Computer Vision/Graphics.md",
@@ -238,6 +231,12 @@
     "Semester 1/Computer Vision/PnP.md",
     "Semester 1/Reinforcement Learning/Examples of Function Approximations.md",
     "Semester 1/Machine Learning/Deep Neural Networks.md",
+    "Semester 1/Computer Vision/2D Gradient.md",
+    "Semester 1/Computer Vision/Camera.md",
+    "Semester 1/Computer Vision/CMMD Score.md",
+    "Semester 1/Reinforcement Learning/Q-Learning.md",
+    "Semester 1/Reinforcement Learning/Policy Evaluation.md",
+    "Semester 1/Computer Vision/Sobel Filter.md",
     "Semester 2/Agentic Seminar",
     "Semester 2/Embedded ML",
     "Semester 2",
