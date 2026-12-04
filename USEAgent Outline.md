@@ -9,8 +9,6 @@ This is the outline of the talk on [[USEAgent as AI Software Engineer]]
 	   Author: Leonhard Applis and Yuntong Zhang (joint first authors from National University of Singapore)
 	   Presented at Proceedings of the 2026 IEEE/ACM 48th ICSE '26
 	   26 citations (Semantic Scholar)
-	2. Why I chose this paper?
-	   Having a single agent that can perform the work of multiple specialized agents is intriguing for me who has 3+ years of experience as a Software Engineer.
 4. Section: Motivation (3 slides)
 	1. The problem
 		Software Engineering is composed of multiple tasks like 
@@ -95,3 +93,5 @@ This is the outline of the talk on [[USEAgent as AI Software Engineer]]
 	2. Lack of Backtracking
 	3. Overfitting tests in the Repo
 9. My Thoughts:
+	1. Criticisms
+		1. 
