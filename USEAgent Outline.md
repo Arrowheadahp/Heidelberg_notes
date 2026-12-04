@@ -16,14 +16,10 @@ Outline:
 	   Presented at Proceedings of the 2026 IEEE/ACM 48th ICSE '26
 4. Section: Introduction (2 slides)
 	1. The problem
-		Software Engineering is composed of multiple tasks like 
-		- Editing Code
-		- Finding Relevant code
-		- Finding relevant tests
-		- Reproducing bugs
-		- Reviewing code
-		- Executing tests 
-		- etc (additional paper shows 112 such tasks across 5 phases of Software Development)
+		Software Engineering is composed of multiple tasks 
+		Additional paper[2] shows 112 such tasks across 5 phases of Software Development)
+		The phases are 
+			Design, development, testing, maintenance, management
 	2. Proposal and Benefits
 		Goal is to "build an unified agent which can orchestrate and handle multiple capabilities"
 		- Applicable to multiple Software engineering tasks
@@ -61,7 +57,7 @@ Outline:
 	3. Actions
 	   Gets as input: Outcome to achieve
 	   Changes Task State as well
-	   Description of each of the 7 actions
+	   Description of each of the 7 actions in brief
 	4. Task State
 	   Consensus Memory to communicate with other Actions using Artifacts
 	   Includes:
@@ -73,6 +69,8 @@ Outline:
 		1. Reasoning and Actions interleaved
 		2. step up from only actions and chain of thought
 		3. wide range of usage
+		4. Meta Agent reasons with the task state, task description and previous outputs
+		5. takes action be invoking Actions from action space
 7. Section: Benchmark
 	1. Need for a new Benchmark:
 		1. No single benchmark available to test all purpose AI Software Engineers
@@ -87,6 +85,9 @@ Outline:
 		3. Repocod: Code generation
 		4. Repotest: Test Generation
 		5. Compound +2
+	4. Challenges (additional Paper 3)
+		1. Emergent properties of LLMs pose challenges in testing
+		2. tasks such as design, documentation, analytics are hard to verify and benchmark
 8. Section: Evaluation
 	1. Efficacy of USE Agent vs OpenHands
 	2. Solutions memorized or not
@@ -99,9 +100,9 @@ Outline:
 		2. Lack of Backtracking
 		3. Overfitting tests in the Repo
 		4. Test coverage as a proxy for capability instead of semantic coverage
-	2. Criticisms (Synthesis) ( 3 slides):
-		1. Additional paper no 3 talks about 112 distinct tasks for Software Engineering of which USEAgent only tackles 6 of them that are easily verifiable. 
-		   Performance of USEAgent with more actions has not been verified.
+	2. Criticisms:
+		1. USEAgent and USEBench only tackles 6 of tasks that are easily verifiable. 
+		   Performance of USEAgent with more actions and actions that are not easily verifiable has not been verified.
 		2. Additional paper 2 warns weak tests against false positives and test coverage is an inadequate oracle. USEBench inherits the leakages of its composing benchmarks
 		3. Additional Paper 1, React,  states observation as a grounded environment feedback but in META Agent, the observation is output from another LLM. the loop is therefore not as grounded and may be self graded.
 	3. Key Takeaway: a dynamic orchestration of specialized agents works better than the sum of its parts.
@@ -116,3 +117,11 @@ Outline:
 			   Cheap and interpretable but not versatile since restricted autonomy given during agent decision making.
 		2. Openhands [[CodeActAgent]] and Google Jules uses provide a console to LLM to execute any command. 
 			   "Extremely flexible but hard to control". Difficult to interpret and raise security concern
+
+- Editing Code
+		- Finding Relevant code
+		- Finding relevant tests
+		- Reproducing bugs
+		- Reviewing code
+		- Executing tests 
+		- etc (
