@@ -1,15 +1,20 @@
 This is the outline of the talk on [[USEAgent as AI Software Engineer]]
 
+Additional papers: 
+1. React: https://arxiv.org/abs/2210.03629
+2. Survey on Large Language Models for Software Engineering: https://arxiv.org/abs/2312.15223
+3. Large Language models for Software Engineering: Survey and open problems: https://arxiv.org/abs/2310.03533
+
+Outline:
 1. Title:
    Unified Software Engineering Agent as AI Software Engineer
    -presented by Prasun Kumar Bhuin
 2. Outline
-3. Section: Context (2 slides)
+3. Section: Context 
 	1. About the paper
 	   Author: Leonhard Applis and Yuntong Zhang (joint first authors from National University of Singapore)
 	   Presented at Proceedings of the 2026 IEEE/ACM 48th ICSE '26
-	   26 citations (Semantic Scholar)
-4. Section: Motivation (3 slides)
+4. Section: Introduction (2 slides)
 	1. The problem
 		Software Engineering is composed of multiple tasks like 
 			- Editing Code
@@ -96,13 +101,14 @@ This is the outline of the talk on [[USEAgent as AI Software Engineer]]
 		3. Overfitting tests in the Repo
 	2. Criticisms:
 		1. Paper mentions more tasks that software Engineers need to perform (like deployment, design, review etc.) but no actions added for these and no test cases in USEBench.
-	3. Key takeaways
+	3. Key Takeaway: a dynamic orchestration of specialized agents works better than the sum of its parts.
+11. References
 
 
 
 
 
-	4. Current solutions and why they are not enough
+	5. Current solutions and why they are not enough
 		1. [[AutoCodeRover]] and Agentless are specialized for a specific task and workflow based. 
 			   Cheap and interpretable but not versatile since restricted autonomy given during agent decision making.
 		2. Openhands [[CodeActAgent]] and Google Jules uses provide a console to LLM to execute any command. 
