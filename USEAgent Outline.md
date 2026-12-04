@@ -1,7 +1,7 @@
 This is the outline of the talk on [[USEAgent as AI Software Engineer]]
 
 1. Title:
-   Unified Software Engineering Agent as AI Software Agent
+   Unified Software Engineering Agent as AI Software Engineer
    -presented by Prasun Kumar Bhuin
 2. Outline
 3. Section: Context (2 slides)
@@ -83,15 +83,15 @@ This is the outline of the talk on [[USEAgent as AI Software Engineer]]
 	4. Combination: 
 		1. partial fix
 		2. feature development
-7. Evaluation
+7. Section: Evaluation
 	1. Efficacy of USE Agent vs OpenHands
 	2. Solutions memorized or not
-	3. Ablation Study (removing dynamic action choice)
+	3. Ablation Study (removing dynamic action choice and Execute Tests)
 	4. Cost Analysis
-8. Limitations
-	1. Natural Language Ambiguity
-	2. Lack of Backtracking
-	3. Overfitting tests in the Repo
-9. My Thoughts:
-	1. Criticisms
-		1. 
+8. Section: Discussion
+	1. Limitations
+	2. Natural Language Ambiguity
+	3. Lack of Backtracking
+	4. Overfitting tests in the Repo
+	5. Criticisms
+	6. Key takeaways
