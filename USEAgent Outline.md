@@ -19,7 +19,11 @@ Outline:
 		Software Engineering is composed of multiple tasks 
 		Additional paper[2] shows 112 such tasks across 5 phases of Software Development)
 		The phases are 
-			Design, development, testing, maintenance, management
+			Requirements and Design
+			Development
+			Testing
+			Maintenance
+			Management
 	2. Proposal and Benefits
 		Goal is to "build an unified agent which can orchestrate and handle multiple capabilities"
 		- Applicable to multiple Software engineering tasks
@@ -73,8 +77,8 @@ Outline:
 		5. takes action be invoking Actions from action space
 7. Section: Benchmark
 	1. Need for a new Benchmark:
-		1. No single benchmark available to test all purpose AI Software Engineers
-		2. Existing benchmarks are fragmented
+		1. Existing benchmarks are fragmented differing in scope and metric
+		2. No single benchmark available to test all purpose AI Software Engineers
 	2. USE Bench
 		1. Unified Interface for agentic interaction with unified Benchmark
 		2. Single API for the benchmark
@@ -88,12 +92,13 @@ Outline:
 	4. Challenges (additional Paper 3)
 		1. Emergent properties of LLMs pose challenges in testing
 		2. tasks such as design, documentation, analytics are hard to verify and benchmark
-8. Section: Evaluation
-	1. Efficacy of USE Agent vs OpenHands
-	2. Solutions memorized or not
-	3. Ablation Study (removing dynamic action choice and Execute Tests)
-	4. Self configuration (Different tasks make the Meta agent choose actions differently)
-	5. Cost Analysis
+8. Section: Evaluation (6 slides)
+	1. Setup: Claude 3.5 sonnet, Deepseekv3, temp:0
+	2. Efficacy of USE Agent vs OpenHands
+	3. Solutions memorized or not
+	4. Ablation Study (removing dynamic action choice and Execute Tests)
+	5. Self configuration (Different tasks make the Meta agent choose actions differently)
+	6. Cost Analysis
 9. Section: Discussion
 	1. Limitations
 		1. Natural Language Ambiguity
@@ -101,11 +106,11 @@ Outline:
 		3. Overfitting tests in the Repo
 		4. Test coverage as a proxy for capability instead of semantic coverage
 	2. Criticisms:
-		1. USEAgent and USEBench only tackles 6 of tasks that are easily verifiable. 
+		1. USEAgent and USEBench tackles 6 tasks that are easily verifiable and does not tackle others. 
 		   Performance of USEAgent with more actions and actions that are not easily verifiable has not been verified.
 		2. Additional paper 2 warns weak tests against false positives and test coverage is an inadequate oracle. USEBench inherits the leakages of its composing benchmarks
-		3. Additional Paper 1, React,  states observation as a grounded environment feedback but in META Agent, the observation is output from another LLM. the loop is therefore not as grounded and may be self graded.
-	3. Key Takeaway: a dynamic orchestration of specialized agents works better than the sum of its parts.
+		3. Additional Paper 1, React,  states observation as a grounded environment feedback but for META Agent, some of the observation is output from another LLM. the loop is therefore not as grounded and may be self graded.
+	3. Key Takeaway: "A dynamic orchestration of coarse, intent based actions gives a good trade-off between versatility across tasks, and interpretability for developers."
 10. References
 
 
