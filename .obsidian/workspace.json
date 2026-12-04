@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Semester 2/SWE Seminar/USEAgent as AI Software Engineer.md",
+                "file": "Semester 2/SWE Seminar/USEAgent.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "USEAgent as AI Software Engineer"
+              "title": "USEAgent"
             }
           }
         ],
@@ -244,8 +244,8 @@
   },
   "active": "2cb299b617f1a224",
   "lastOpenFiles": [
-    "Semester 2/SWE Seminar/USEAgent as AI Software Engineer.md",
     "Semester 2/SWE Seminar/USEAgent.md",
+    "Semester 2/SWE Seminar/USEAgent as AI Software Engineer.md",
     "USEAgent Outline.md",
     "Semester 2/SWE Seminar/USE-Bench.md",
     "Semester 2/Agentic Seminar/A-Mem presentation outline 2.md",
