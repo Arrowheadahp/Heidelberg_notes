@@ -19,19 +19,20 @@ This is the outline of the talk on [[USEAgent as AI Software Engineer]]
 			- Reviewing code
 			- Executing tests 
 			- etc
-	2. Current solutions and why they are not enough
-		1. [[AutoCodeRover]] and Agentless are specialized for a specific task and workflow based. 
-			   Cheap and interpretable but not versatile since restricted autonomy given during agent decision making.
-		2. Openhands [[CodeActAgent]] and Google Jules uses provide a console to LLM to execute any command. 
-			   "Extremely flexible but hard to control". Difficult to interpret and raise security concern
-	3. Proposal and Benefits
+	2. Proposal and Benefits
 		Goal is to "build an unified agent which can orchestrate and handle multiple capabilities"
 		- Applicable to multiple Software engineering tasks
 		- Utilizes domain specific optimization
 		- Interpretable
 		- More effective ensemble. Example: "better test-generation should benefit reproduction in program repair"
 		- More Feasible to co-opt it Unified Agent in future development environments
-5. Section: Methodology
+5. Related Work
+   4 divisions and how different agents are configured
+	1. Predefined Workflow/ dynamic (cost and interpretability vs versatility)
+	2. handles multiple task types or not
+	3. Granularity of unit of work (terminal level command gives"Extremely flexible but hard to control". Difficult to interpret and raise security concern)
+	4. is multi agent system or not
+6. Section: Methodology
 	1. Parts of the Agent:
 		1. Orchestrator: Meta Agent
 		   React style loop that reasons with output from previous action and decides on the next action
@@ -67,7 +68,7 @@ This is the outline of the talk on [[USEAgent as AI Software Engineer]]
 		1. Reasoning and Actions interleaved
 		2. step up from only actions and chain of thought
 		3. wide range of usage
-6. Section: Testing Benchmark
+7. Section: Benchmark
 	1. Need for a new Benchmark:
 		1. No single benchmark available to test all purpose AI Software Engineers
 		2. Existing benchmarks are fragmented
@@ -75,23 +76,34 @@ This is the outline of the talk on [[USEAgent as AI Software Engineer]]
 		1. Unified Interface for agentic interaction with unified Benchmark
 		2. Single API for the benchmark
 		3. Amalgamation of 4 benchmarks
-	3. Individual Benchmarks with examples
+	3. Individual Benchmarks with examples and count of tests
 		1. SWE Bench Verified: program repair
 		2. SWT bench lite: Regression testing
 		3. Repocod: Code generation
 		4. Repotest: Test Generation
-	4. Combination: 
-		1. partial fix
-		2. feature development
-7. Section: Evaluation
+		5. partial fix
+		6. feature development
+8. Section: Evaluation
 	1. Efficacy of USE Agent vs OpenHands
 	2. Solutions memorized or not
 	3. Ablation Study (removing dynamic action choice and Execute Tests)
-	4. Cost Analysis
-8. Section: Discussion
+	4. Self configuration (Different tasks make the Meta agent choose actions differently)
+	5. Cost Analysis
+9. Section: Discussion
 	1. Limitations
-	2. Natural Language Ambiguity
-	3. Lack of Backtracking
-	4. Overfitting tests in the Repo
-	5. Criticisms
-	6. Key takeaways
+		1. Natural Language Ambiguity
+		2. Lack of Backtracking
+		3. Overfitting tests in the Repo
+	2. Criticisms:
+		1. Paper mentions more tasks that software Engineers need to perform (like deployment, design, review etc.) but no actions added for these and no test cases in USEBench.
+	3. Key takeaways
+
+
+
+
+
+	4. Current solutions and why they are not enough
+		1. [[AutoCodeRover]] and Agentless are specialized for a specific task and workflow based. 
+			   Cheap and interpretable but not versatile since restricted autonomy given during agent decision making.
+		2. Openhands [[CodeActAgent]] and Google Jules uses provide a console to LLM to execute any command. 
+			   "Extremely flexible but hard to control". Difficult to interpret and raise security concern
