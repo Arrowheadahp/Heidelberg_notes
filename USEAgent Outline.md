@@ -17,13 +17,13 @@ Outline:
 4. Section: Introduction (2 slides)
 	1. The problem
 		Software Engineering is composed of multiple tasks like 
-			- Editing Code
-			- Finding Relevant code
-			- Finding relevant tests
-			- Reproducing bugs
-			- Reviewing code
-			- Executing tests 
-			- etc
+		- Editing Code
+		- Finding Relevant code
+		- Finding relevant tests
+		- Reproducing bugs
+		- Reviewing code
+		- Executing tests 
+		- etc (additional paper shows 112 such tasks)
 	2. Proposal and Benefits
 		Goal is to "build an unified agent which can orchestrate and handle multiple capabilities"
 		- Applicable to multiple Software engineering tasks
@@ -86,8 +86,7 @@ Outline:
 		2. SWT bench lite: Regression testing
 		3. Repocod: Code generation
 		4. Repotest: Test Generation
-		5. partial fix
-		6. feature development
+		5. Compound +2
 8. Section: Evaluation
 	1. Efficacy of USE Agent vs OpenHands
 	2. Solutions memorized or not
