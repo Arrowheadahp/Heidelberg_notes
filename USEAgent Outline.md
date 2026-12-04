@@ -59,5 +59,33 @@ This is the outline of the talk on [[USEAgent as AI Software Engineer]]
 	   Changes Task State as well
 	   Description of each of the 7 actions
 	4. Task State
-	   Consensus Memory to communicate with other Actio
-	5. [[ReAct]] 
+	   Consensus Memory to communicate with other Actions using Artifacts
+	   Includes:
+		1. Code locations
+		2. test locations
+		3. Execution Results
+		4. Diff Store
+	5. [[ReAct]] (additional Paper used extensively in Meta Agent)
+		1. Reasoning and Actions interleaved
+		2. step up from only actions and chain of thought
+		3. wide range of usage
+6. Section: Testing Benchmark
+	1. Need for a new Benchmark:
+		1. No single benchmark available to test all purpose AI Software Engineers
+		2. Existing benchmarks are fragmented
+	2. USE Bench
+		1. Unified Interface for agentic interaction with unified Benchmark
+		2. Single API for the benchmark
+		3. Amalgamation of 4 benchmarks
+	3. Individual Benchmarks with examples
+		1. SWE Bench Verified: program repair
+		2. SWT bench lite: Regression testing
+		3. Repocod: Code generation
+		4. Repotest: Test Generation
+	4. Combination: 
+		1. partial fix
+		2. feature development
+7. Evaluation
+	1. Setup: 
+	   USE Agent vs Openhands 
+	2. Efficacy of 
