@@ -69,7 +69,7 @@ Outline:
 		2. test locations
 		3. Execution Results
 		4. Diff Store
-	5. [[ReAct]] (additional Paper used extensively in Meta Agent)
+	5. ReAct (additional Paper used extensively in Meta Agent)
 		1. Reasoning and Actions interleaved
 		2. step up from only actions and chain of thought
 		3. wide range of usage
@@ -99,8 +99,11 @@ Outline:
 		1. Natural Language Ambiguity
 		2. Lack of Backtracking
 		3. Overfitting tests in the Repo
+		4. Test coverage as a proxy for capability instead of semantic coverage
 	2. Criticisms:
-		1. Paper mentions more tasks that software Engineers need to perform (like deployment, design, review etc.) but no actions added for these and no test cases in USEBench.
+		1. Additional paper no 3 talks about 112 distinct tasks for Software Engineering of which USEAgent only tackles 6 of them that are easily verifiable
+		2. Additional paper 2 warns weak tests against false positives and test coverage is an inadequate oracle. USEBench inherits the leakages of its composing benchmarks
+		3. React states observation as a grounded environment feedback but in META Agent, the observation is output from another LLM. the loop is therefore not as grounded and may be self graded.
 	3. Key Takeaway: a dynamic orchestration of specialized agents works better than the sum of its parts.
 11. References
 
