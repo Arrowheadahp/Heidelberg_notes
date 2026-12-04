@@ -86,6 +86,12 @@ This is the outline of the talk on [[USEAgent as AI Software Engineer]]
 		1. partial fix
 		2. feature development
 7. Evaluation
-	1. Setup: 
-	   USE Agent vs Openhands 
-	2. Efficacy of 
+	1. Efficacy of USE Agent vs OpenHands
+	2. Solutions memorized or not
+	3. Ablation Study (removing dynamic action choice)
+	4. Cost Analysis
+8. Limitations
+	1. Natural Language Ambiguity
+	2. Lack of Backtracking
+	3. Overfitting tests in the Repo
+9. My Thoughts:
