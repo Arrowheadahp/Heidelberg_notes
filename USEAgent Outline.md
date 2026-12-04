@@ -35,11 +35,29 @@ This is the outline of the talk on [[USEAgent as AI Software Engineer]]
 		- More Feasible to co-opt it Unified Agent in future development environments
 5. Section: Methodology
 	1. Parts of the Agent:
-		1. Meta Agent
-		2. Actions
-		3. Task State
+		1. Orchestrator: Meta Agent
+		   React style loop that reasons with output from previous action and decides on the next action
+		2. Actions: 
+		   The list of specialized actions available to the Meta Agent that can be invoked multiple times
+		3. Memory: 
+			1. short term : presented to Meta Agent
+			2. consensus memory (shared knowledge): Task state
+			3. long term: RAG
 	2. Meta Agent
 	   Solves the challenge to Adapt to tasks beyond a fixed workflow.
+	   Loop
+		1. Observe
+			1. Current Task State
+			2. overall task description
+			3. Output from previous task
+		2. Select action from action space
+		3. Invoke action with only outcome to achieve
+		4. if satisfactory answer or predefined limit reached
+			1. invoke finish action
 	3. Actions
+	   Gets as input: Outcome to achieve
+	   Changes Task State as well
+	   Description of each of the 7 actions
 	4. Task State
+	   Consensus Memory to communicate with other Actio
 	5. [[ReAct]] 
