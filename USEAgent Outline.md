@@ -23,7 +23,7 @@ Outline:
 		- Reproducing bugs
 		- Reviewing code
 		- Executing tests 
-		- etc (additional paper shows 112 such tasks)
+		- etc (additional paper shows 112 such tasks across 5 phases of Software Development)
 	2. Proposal and Benefits
 		Goal is to "build an unified agent which can orchestrate and handle multiple capabilities"
 		- Applicable to multiple Software engineering tasks
@@ -33,9 +33,9 @@ Outline:
 		- More Feasible to co-opt it Unified Agent in future development environments
 5. Related Work
    4 divisions and how different agents are configured
-	1. Predefined Workflow/ dynamic (cost and interpretability vs versatility)
+	1. Predefined Workflow/ dynamic (cost and interpretability vs versatility): AutoCodeRover, Agentless
 	2. handles multiple task types or not
-	3. Granularity of unit of work (terminal level command gives"Extremely flexible but hard to control". Difficult to interpret and raise security concern)
+	3. Granularity of unit of work (terminal level command gives"Extremely flexible but hard to control". Difficult to interpret and raise security concern): CodeActAgent, Jules
 	4. is multi agent system or not
 6. Section: Methodology
 	1. Parts of the Agent:
@@ -99,12 +99,13 @@ Outline:
 		2. Lack of Backtracking
 		3. Overfitting tests in the Repo
 		4. Test coverage as a proxy for capability instead of semantic coverage
-	2. Criticisms:
-		1. Additional paper no 3 talks about 112 distinct tasks for Software Engineering of which USEAgent only tackles 6 of them that are easily verifiable
+	2. Criticisms (Synthesis) ( 3 slides):
+		1. Additional paper no 3 talks about 112 distinct tasks for Software Engineering of which USEAgent only tackles 6 of them that are easily verifiable. 
+		   Performance of USEAgent with more actions has not been verified.
 		2. Additional paper 2 warns weak tests against false positives and test coverage is an inadequate oracle. USEBench inherits the leakages of its composing benchmarks
-		3. React states observation as a grounded environment feedback but in META Agent, the observation is output from another LLM. the loop is therefore not as grounded and may be self graded.
+		3. Additional Paper 1, React,  states observation as a grounded environment feedback but in META Agent, the observation is output from another LLM. the loop is therefore not as grounded and may be self graded.
 	3. Key Takeaway: a dynamic orchestration of specialized agents works better than the sum of its parts.
-11. References
+10. References
 
 
 
