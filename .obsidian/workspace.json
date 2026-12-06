@@ -237,15 +237,15 @@
         "y": 144,
         "width": 1036,
         "height": 767,
-        "maximize": true,
+        "maximize": false,
         "zoom": 0
       }
     ]
   },
-  "active": "2cb299b617f1a224",
+  "active": "5ec45331c56268c4",
   "lastOpenFiles": [
-    "Semester 2/SWE Seminar/USEAgent as AI Software Engineer.md",
     "USEAgent Outline.md",
+    "Semester 2/SWE Seminar/USEAgent as AI Software Engineer.md",
     "Semester 2/SWE Seminar/USE-Bench.md",
     "Semester 2/SWE Seminar/USEAgent.md",
     "Semester 2/Agentic Seminar/A-Mem presentation outline 2.md",
