@@ -1,9 +1,10 @@
 This is the outline of the talk on [[USEAgent as AI Software Engineer]]
 
 Additional papers: 
-1. React: https://arxiv.org/abs/2210.03629
+1. React: https://arxiv.org/abs/2210.03629 (https://openreview.net/forum?id=WE_vluYUL-X)
 2. Survey on Large Language Models for Software Engineering: https://arxiv.org/abs/2312.15223
 3. Large Language models for Software Engineering: Survey and open problems: https://arxiv.org/abs/2310.03533
+4. Programming with Pixels: Can Computer-Use Agents do Software Engineering? (https://openreview.net/forum?id=9N4Ps9Psfr.)
 
 Total: roughly 24-26 slides
 Outline:
@@ -92,12 +93,13 @@ Outline:
 		5. Compound:
 			1. Partial Fix: 100 tasks
 			2. Feature Development: 46 tasks
-	4. Challenges (additional Paper 3)
-		1. Emergent properties of LLMs pose challenges in testing
-		2. tasks such as design, documentation, analytics are hard to verify and benchmark
+%%	4. Challenges (additional Paper 3)
+		6. Emergent properties of LLMs pose challenges in testing
+		7. tasks such as design, documentation, analytics are hard to verify and benchmark%%
 8. Section: Evaluation (6 slides)
 	1. Setup: Claude 3.5 sonnet, Deepseekv3, temp:0 etc
 	2. Efficacy of USE Agent vs OpenHands
+		1. Additional Paper 4 (generalized agents vs specialized agent)
 	3. Solutions memorized or not
 	4. Ablation Study (removing dynamic action choice and Execute Tests)
 	5. Self configuration (Different tasks make the Meta agent choose actions differently)
