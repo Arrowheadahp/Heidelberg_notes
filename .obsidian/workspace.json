@@ -237,7 +237,7 @@
         "y": 144,
         "width": 1036,
         "height": 767,
-        "maximize": true,
+        "maximize": false,
         "zoom": 0
       }
     ]
