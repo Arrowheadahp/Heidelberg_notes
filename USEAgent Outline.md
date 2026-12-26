@@ -5,6 +5,7 @@ Additional papers:
 2. Survey on Large Language Models for Software Engineering: https://arxiv.org/abs/2312.15223
 3. Large Language models for Software Engineering: Survey and open problems: https://arxiv.org/abs/2310.03533
 4. Programming with Pixels: Can Computer-Use Agents do Software Engineering? (https://openreview.net/forum?id=9N4Ps9Psfr.)
+5. https://www.researchgate.net/publication/385899519_An_Empirical_Study_on_LLM-based_Agents_for_Automated_Bug_Fixing
 
 Total: roughly 24-26 slides
 Outline:

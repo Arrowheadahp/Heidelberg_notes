@@ -23,8 +23,26 @@
               "icon": "lucide-file",
               "title": "USEAgent as AI Software Engineer"
             }
+          },
+          {
+            "id": "61e191cd6dfe2cae",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "conflict-files-obsidian-git.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "conflict-files-obsidian-git"
+            }
           }
         ],
+        "currentTab": 1,
         "stacked": true
       }
     ],
@@ -188,8 +206,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 372.699951171875
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -206,59 +223,19 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "floating": {
-    "id": "2e80143a43a7130c",
-    "type": "floating",
-    "children": [
-      {
-        "id": "1ef0ceb4077ad64b",
-        "type": "window",
-        "children": [
-          {
-            "id": "d68b841b928cd5eb",
-            "type": "tabs",
-            "children": [
-              {
-                "id": "2cb299b617f1a224",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "USEAgent Outline.md",
-                    "mode": "source",
-                    "source": false,
-                    "backlinks": null,
-                    "propertiesDisplay": null,
-                    "inlineTitle": null
-                  },
-                  "icon": "lucide-file",
-                  "title": "USEAgent Outline"
-                }
-              }
-            ]
-          }
-        ],
-        "direction": "vertical",
-        "x": 280,
-        "y": 144,
-        "width": 1046,
-        "height": 768,
-        "maximize": true,
-        "zoom": 0
-      }
-    ]
-  },
-  "active": "2cb299b617f1a224",
+  "active": "61e191cd6dfe2cae",
   "lastOpenFiles": [
     "Semester 2/SWE Seminar/USEAgent as AI Software Engineer.md",
+    "conflict-files-obsidian-git.md",
     "USEAgent Outline.md",
-    "Semester 2/SWE Seminar/USE-Bench.md",
+    "Semester 2/SWE Seminar/USEAgent Outline.md",
     "Semester 2/SWE Seminar/USEAgent.md",
+    "Semester 2/SWE Seminar/Research Topics in SWE.md",
+    "Semester 2/SWE Seminar/USE-Bench.md",
     "Semester 2/Agentic Seminar/A-Mem presentation outline 2.md",
     "Semester 2/Agentic Seminar/A-MEM.md",
     "Semester 2/Agentic Seminar/Agentic Problem Solving.md",
     "Semester 2/Agentic Seminar/Presentation outline AMem.md",
-    "conflict-files-obsidian-git.md",
     "Images/Pasted image 20261115010826.png",
     "Images/Pasted image 20261115010028.png",
     "Images/Pasted image 20261114190236.png",
@@ -270,7 +247,6 @@
     "Semester 2/Embedded ML/Embedded Machine Learning.md",
     "Semester 2/Embedded ML/Batch Gradient Descent.md",
     "Semester 2/SWE Seminar",
-    "Semester 2/SWE Seminar/Research Topics in SWE.md",
     "Courses.md",
     "Semester 1/Computer Vision/Geometry of 2 views.md",
     "Semester 1/Reinforcement Learning/N-Step Bootstrapping.md",
@@ -283,7 +259,6 @@
     "Semester 1/Computational Statistics/Continuous Probability Distribution.md",
     "Semester 1/Computer Vision/Edge Detection and Linking.md",
     "Semester 1/Computer Vision/PnP.md",
-    "Semester 1/Reinforcement Learning/Examples of Function Approximations.md",
     "Semester 2/Agentic Seminar",
     "Semester 2/Embedded ML",
     "Semester 2",
