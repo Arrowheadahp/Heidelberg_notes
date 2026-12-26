@@ -15,7 +15,10 @@
               "state": {
                 "file": "Semester 2/SWE Seminar/USEAgent as AI Software Engineer.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "USEAgent as AI Software Engineer"
@@ -223,7 +226,10 @@
                   "state": {
                     "file": "USEAgent Outline.md",
                     "mode": "source",
-                    "source": false
+                    "source": false,
+                    "backlinks": null,
+                    "propertiesDisplay": null,
+                    "inlineTitle": null
                   },
                   "icon": "lucide-file",
                   "title": "USEAgent Outline"
@@ -233,11 +239,11 @@
           }
         ],
         "direction": "vertical",
-        "x": 281,
+        "x": 280,
         "y": 144,
-        "width": 1041,
+        "width": 1046,
         "height": 768,
-        "maximize": false,
+        "maximize": true,
         "zoom": 0
       }
     ]
