@@ -6,6 +6,7 @@ Additional papers:
 3. Large Language models for Software Engineering: Survey and open problems: https://arxiv.org/abs/2310.03533
 4. Programming with Pixels: Can Computer-Use Agents do Software Engineering? (https://openreview.net/forum?id=9N4Ps9Psfr.)
 5. https://www.researchgate.net/publication/385899519_An_Empirical_Study_on_LLM-based_Agents_for_Automated_Bug_Fixing
+6. Comparing AI coding agents: https://2026.msrconf.org/details/msr-2026-mining-challenge/16/Comparing-AI-Coding-Agents-A-Task-Stratified-Analysis-of-Pull-Request-Acceptance
 
 Total: roughly 24-26 slides
 Outline:
